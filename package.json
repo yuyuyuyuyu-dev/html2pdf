@@ -47,7 +47,7 @@
 	"dependencies": {
 		"cheerio": "^1.2.0",
 		"commander": "^15.0.0",
-		"inquirer": "^14.2.2",
+		"inquirer": "^15.0.0",
 		"mime-types": "^3.0.2",
 		"puppeteer-core": "^26.0.0"
 	}
